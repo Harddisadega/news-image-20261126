@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Image — 26 November 2026</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1024px; height: 1024px; }
+  body {
+    background: #f8f4e9;
+    color: #141414;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 14px 26px 10px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---------- Masthead ---------- */
+  .masthead { text-align: center; }
+  .kicker {
+    font-size: 10px; letter-spacing: 4px; font-weight: bold;
+    color: #b3122e; text-transform: uppercase;
+  }
+  h1 {
+    font-size: 40px; line-height: 1.05; font-weight: 900;
+    letter-spacing: 1px; margin: 2px 0 3px;
+  }
+  .dateline {
+    display: flex; justify-content: space-between;
+    border-top: 3px solid #141414;
+    border-bottom: 1px solid #141414;
+    padding: 4px 2px;
+    font-size: 11px; font-weight: bold; letter-spacing: 1.5px;
+  }
+
+  /* ---------- Lead stories ---------- */
+  .leads {
+    display: flex; gap: 20px;
+    padding: 8px 0 6px;
+    border-bottom: 3px solid #141414;
+  }
+  .lead { flex: 1; }
+  .lead + .lead { border-left: 1px solid #c9c0a8; padding-left: 20px; }
+  .chip {
+    display: inline-block; background: #b3122e; color: #fff;
+    font-size: 9px; font-weight: bold; letter-spacing: 1.5px;
+    padding: 2px 7px; margin-bottom: 5px; text-transform: uppercase;
+  }
+  .lead h2 { font-size: 21px; line-height: 1.1; font-weight: 900; margin-bottom: 3px; }
+  .lead p { font-size: 11px; line-height: 1.35; color: #222; }
+
+  /* ---------- Grid of 48 ---------- */
+  .grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    column-gap: 16px;
+    padding-top: 2px;
+  }
+  .cell { border-top: 1px solid #ddd5c2; padding: 3px 0 0; overflow: hidden; }
+  .cell:nth-child(-n+4) { border-top: none; }
+  .tag {
+    font-size: 7.5px; font-weight: bold; letter-spacing: 1px;
+    color: #b3122e; text-transform: uppercase; margin-bottom: 1px;
+  }
+  .cell h3 { font-size: 9.5px; line-height: 1.1; font-weight: 900; margin-bottom: 2px; }
+  .cell p { font-size: 8px; line-height: 1.15; color: #222; }
+
+  /* ---------- Footer ---------- */
+  .footer {
+    border-top: 3px solid #141414;
+    margin-top: 4px; padding-top: 3px;
+    display: flex; justify-content: space-between;
+    font-size: 9px; font-weight: bold; letter-spacing: 1.5px;
+  }
+</style>
+</head>
+<body>
+
+  <header class="masthead">
+    <div class="kicker">One Day &middot; Fifty Stories &middot; From Around the World</div>
+    <h1>THE WORLD IN ONE IMAGE</h1>
+    <div class="dateline">
+      <span>THURSDAY &middot; 26 NOVEMBER 2026</span>
+      <span>ONE DAY &middot; 50 STORIES</span>
+    </div>
+  </header>
+
+  <section class="leads">
+    <article class="lead">
+      <span class="chip">Gulf &middot; Drone Strike</span>
+      <h2>Iran-Blamed Drone Strike Kills Two Italians in Kuwait</h2>
+      <p>Two Italian technicians are killed in a drone attack in Kuwait that Italy and Kuwait blame on Iran &mdash; Iran denies it. The victims worked for a Rheinmetall unit.</p>
+    </article>
+    <article class="lead">
+      <span class="chip">Energy &middot; Red Sea Tensions</span>
+      <h2>Houthis Hit Saudi Arabia&rsquo;s Biggest Refinery as Oil Nears $95</h2>
+      <p>Yemen&rsquo;s Houthis claim strikes on Saudi Arabia&rsquo;s largest refinery at Ras Tanura and Red Sea ports, fuelling supply fears; Brent crude climbs to around $95 a barrel.</p>
+    </article>
+  </section>
+
+  <section class="grid">
+    <article class="cell"><div class="tag">Gaza</div><h3>Israeli Strike Kills Hamas Education Official</h3><p>A strike in Deir al-Balah kills Hamas deputy education minister Abu Nada and his wife, on a third straight night.</p></article>
+    <article class="cell"><div class="tag">Ukraine</div><h3>Russian Missiles Hit Kyiv Mall; Ukraine Burns Refinery</h3><p>Russian missiles hit a Kyiv shopping centre, wounding seven; Ukraine drones set the Slavyansk refinery ablaze.</p></article>
+    <article class="cell"><div class="tag">Europe</div><h3>EU Leaders Split Over &euro;45bn Ukraine Loan</h3><p>EU leaders clash in Brussels over a &euro;45bn loan for Ukraine, with Slovakia, Hungary and Czechia seeking to opt out.</p></article>
+    <article class="cell"><div class="tag">Europe</div><h3>Spain&rsquo;s De Cos Picked as Next ECB Chief</h3><p>Eurozone leaders choose Spanish economist Pablo Hern&aacute;ndez de Cos to succeed Christine Lagarde at the ECB.</p></article>
+    <article class="cell"><div class="tag">US Politics</div><h3>Trump Uses Thanksgiving Message to Attack Rivals</h3><p>Trump uses his Thanksgiving message to attack opponents and immigrants, a day after meeting NATO&rsquo;s Rutte.</p></article>
+    <article class="cell"><div class="tag">US Politics</div><h3>Trump Calls Pre-Election GDP &lsquo;Fake&rsquo;, Demands Probe</h3><p>Trump demands a probe of the Commerce Department after third-quarter GDP is revised up to 4.3% from 3.4%.</p></article>
+    <article class="cell"><div class="tag">Ukraine</div><h3>Zelenskiy Warns Russia Is Preparing a New Mass Strike</h3><p>Zelenskiy says Ukraine has information Russia is planning a new mass strike in the coming days.</p></article>
+    <article class="cell"><div class="tag">Ukraine</div><h3>Ukraine: Our Strikes Were Never Aimed at Libya</h3><p>Ukraine&rsquo;s foreign minister says Kyiv&rsquo;s action against Russian ships in Benghazi targeted Moscow&rsquo;s military, not Libya.</p></article>
+    <article class="cell"><div class="tag">Gulf</div><h3>Supertanker Hit by Mine Near Strait of Hormuz</h3><p>Iran&rsquo;s Guards claim a supertanker carrying over two million barrels was hit by a mine near Khasab.</p></article>
+    <article class="cell"><div class="tag">Germany</div><h3>Germany Arrests Two Over Synagogue Attack Plot</h3><p>Germany arrests two Iraqi suspects in Cologne and Heidelberg over a late-March plot to attack synagogues.</p></article>
+    <article class="cell"><div class="tag">Spain</div><h3>Spain Heads for Snap Election With Vox in Play</h3><p>Voters go to the polls on Sunday in a snap election called by S&aacute;nchez; the far-right Vox could enter government.</p></article>
+    <article class="cell"><div class="tag">Gulf</div><h3>Saudi Defences Intercept Houthi Missiles Aimed at Riyadh</h3><p>Air defences intercept two Houthi missiles heading for Riyadh overnight, plus two drones over Eastern Province.</p></article>
+    <article class="cell"><div class="tag">Africa</div><h3>Dangote Refinery Shares to List on 1 December</h3><p>Nigeria&rsquo;s Dangote refinery shares are set to list on 1 December, in one of Africa&rsquo;s biggest-ever listings.</p></article>
+    <article class="cell"><div class="tag">Africa</div><h3>Guinea-Bissau Junta Delays Elections to 2028</h3><p>Guinea-Bissau&rsquo;s military junta delays presidential and legislative elections until November 2028.</p></article>
+    <article class="cell"><div class="tag">Thailand</div><h3>Bangkok Refinery Blast Injures Nine</h3><p>A large explosion and fire at Bangkok&rsquo;s Bangchak oil refinery injures nine people, three critically.</p></article>
+    <article class="cell"><div class="tag">Indonesia</div><h3>Flooded Illegal Gold Mine Kills 13 in Bogor</h3><p>A flooded illegal gold mine in Bogor, West Java, kills 13 miners and leaves 13 missing 100 metres underground.</p></article>
+    <article class="cell"><div class="tag">Health</div><h3>Ebola in DR Congo Passes 12,000 Cases</h3><p>The DR Congo outbreak passes 12,021 cases with 5,904 deaths, the second-largest outbreak on record.</p></article>
+    <article class="cell"><div class="tag">Health</div><h3>Twice-Yearly HIV Shot Reaches Millions in Africa</h3><p>The twice-yearly HIV prevention shot lenacapavir now reaches millions in Africa at a lower price.</p></article>
+    <article class="cell"><div class="tag">Health</div><h3>US Measles Outbreak: Nine Dead, 6,039 Cases in 2026</h3><p>The CDC reports nine measles deaths in 2026, with 6,039 cases across 47 jurisdictions &mdash; the worst outbreak in decades.</p></article>
+    <article class="cell"><div class="tag">Korea</div><h3>Kim Jong Un Vows More Nuclear Weapons</h3><p>North Korea&rsquo;s Kim vows to build more tactical nuclear weapons after dismissing Trump&rsquo;s diplomatic overtures.</p></article>
+    <article class="cell"><div class="tag">Asia</div><h3>Myanmar Rejects Part of ICJ Genocide Ruling</h3><p>Myanmar refuses to comply with parts of the International Court of Justice&rsquo;s genocide ruling.</p></article>
+    <article class="cell"><div class="tag">Mexico</div><h3>Mexico&rsquo;s President Slams DEA Over Tip Line</h3><p>Mexico&rsquo;s president criticises the DEA over an anonymous tip line, saying it does too little on fentanyl inside the US.</p></article>
+    <article class="cell"><div class="tag">Energy</div><h3>US-Led Group to Buy Lukoil&rsquo;s Foreign Assets</h3><p>A US-led investor group agrees to acquire Russian oil firm Lukoil&rsquo;s international energy assets.</p></article>
+    <article class="cell"><div class="tag">US Media</div><h3>Judge Blocks FCC Review of ABC Licences</h3><p>A judge blocks the FCC&rsquo;s early review of ABC&rsquo;s broadcast licences, which the network says chills press freedom.</p></article>
+    <article class="cell"><div class="tag">US Politics</div><h3>Judge Declines Ban on Taxpayer-Funded Pro-Trump Ads</h3><p>A judge declines a long-term ban on taxpayer-funded pro-Trump adverts criticised as propaganda.</p></article>
+    <article class="cell"><div class="tag">US Politics</div><h3>Second Judge Blocks Birthright Citizenship Order</h3><p>A second federal judge blocks Trump&rsquo;s latest executive order restricting birthright citizenship.</p></article>
+    <article class="cell"><div class="tag">Americas</div><h3>US and Qatar to Help Venezuela Clear Arrears</h3><p>The US and Qatar will help Venezuela clear arrears to a regional development bank, opening new financing.</p></article>
+    <article class="cell"><div class="tag">Chips</div><h3>Nvidia Halts AI Server Shipments to Four Asian States</h3><p>Nvidia halts AI server shipments to Malaysia, Singapore, Thailand and Indonesia under new US chip export rules.</p></article>
+    <article class="cell"><div class="tag">AI</div><h3>US Chip Curbs Slow China&rsquo;s AI Race</h3><p>US chip curbs slow China&rsquo;s AI development &mdash; Z.AI delays its GLM-5.5 model and Moonshot expects longer release cycles.</p></article>
+    <article class="cell"><div class="tag">Japan</div><h3>Japan&rsquo;s JERA in Talks With Anthropic and Meta</h3><p>Japan&rsquo;s biggest power company, JERA, is in talks with Anthropic and Meta to build data centres near Tokyo plants.</p></article>
+    <article class="cell"><div class="tag">Space</div><h3>ESO Warns Over SpaceX&rsquo;s One-Million-Satellite Plan</h3><p>The European Southern Observatory warns over the FCC&rsquo;s approval of SpaceX&rsquo;s one-million-satellite plan.</p></article>
+    <article class="cell"><div class="tag">Markets</div><h3>Asian Stocks Rebound as Nikkei Gains 1.6%</h3><p>Asian stocks rebound &mdash; the Nikkei up 1.6%, the Kospi 1.9% &mdash; after Wall Street recovers from a sharp sell-off.</p></article>
+    <article class="cell"><div class="tag">Korea</div><h3>Bank of Korea Raises Rates to 3.25%</h3><p>The Bank of Korea raises its benchmark rate by 25 basis points to 3.25% and signals further tightening.</p></article>
+    <article class="cell"><div class="tag">Brazil</div><h3>Brazil Mid-November Inflation Slows to 4.64%</h3><p>Brazil&rsquo;s mid-November inflation rises 0.22% on the month and 4.64% on the year, slower than forecast.</p></article>
+    <article class="cell"><div class="tag">UK</div><h3>UK Net Migration Falls to 77,000</h3><p>UK net migration falls to 77,000 in the year to June 2026, the lowest since 1997 outside the pandemic.</p></article>
+    <article class="cell"><div class="tag">UK</div><h3>UK Publishes EU Deal Text With 10-Year Exit Clause</h3><p>The UK publishes its new EU deal text, with a clause allowing border-check costs to be exited in ten years.</p></article>
+    <article class="cell"><div class="tag">UK</div><h3>UK Signs &pound;8bn Deal to Keep Submarines Battle-Ready</h3><p>The UK signs an &pound;8bn deal to ensure its submarines stay &ldquo;battle-ready&rdquo;.</p></article>
+    <article class="cell"><div class="tag">UK</div><h3>Mandelson Kept Lobbying Firm Shares as US Envoy</h3><p>Documents show Peter Mandelson kept shares in a lobbying firm for months while serving as ambassador to the US.</p></article>
+    <article class="cell"><div class="tag">UK</div><h3>Huntingdon Train Attacker Guilty on 14 Counts</h3><p>Anthony Williams, 33, is found guilty of 14 counts of attempted murder over the Huntingdon train attack.</p></article>
+    <article class="cell"><div class="tag">France</div><h3>Depardieu Ordered to Stand Trial Over Rape Claim</h3><p>French film star G&eacute;rard Depardieu is ordered to stand trial over an alleged rape of an actress in 2018.</p></article>
+    <article class="cell"><div class="tag">Sport</div><h3>FIFA Confirms Cyberattack Stole Internal Data</h3><p>FIFA confirms a cyberattack stole internal data, including personal and business information.</p></article>
+    <article class="cell"><div class="tag">US</div><h3>FedEx Cargo Plane Slides Off Miami Runway</h3><p>A FedEx cargo plane slides past the runway at Miami airport, briefly halting flights on Thanksgiving eve.</p></article>
+    <article class="cell"><div class="tag">US</div><h3>Thanksgiving Storm Cancels Hundreds of Flights</h3><p>A Thanksgiving storm batters the US East Coast: hundreds of flights are cancelled, roofs torn off, streets flood.</p></article>
+    <article class="cell"><div class="tag">Sport</div><h3>Bears Beat Lions 39&ndash;35 on Thanksgiving</h3><p>The Chicago Bears beat the Detroit Lions 39&ndash;35, with Caleb Williams throwing the game-winning touchdown.</p></article>
+    <article class="cell"><div class="tag">Sport</div><h3>Rams Beat Packers 26&ndash;13 as Parsons Returns</h3><p>The Los Angeles Rams beat the Green Bay Packers 26&ndash;13; Micah Parsons returns from an ACL injury and records a sack.</p></article>
+    <article class="cell"><div class="tag">Sport</div><h3>Durant Reaches 33,000 Career NBA Points</h3><p>Kevin Durant reaches 33,000 career points &mdash; only the fifth player in history &mdash; as Houston beats Phoenix 116&ndash;104.</p></article>
+    <article class="cell"><div class="tag">Culture</div><h3>Jolie and Pitt Settle French Winery Dispute</h3><p>Angelina Jolie and Brad Pitt settle their years-long legal dispute over their French winery.</p></article>
+    <article class="cell"><div class="tag">Science</div><h3>Runaway Pulsar Races Out of Its Supernova at 1,400 km/s</h3><p>Astronomers find a runaway pulsar racing out of its supernova remnant at over 1,400 km per second.</p></article>
+  </section>
+
+  <footer class="footer">
+    <span>THURSDAY &middot; 26 NOVEMBER 2026</span>
+    <span>SOURCES: REUTERS &middot; AP &middot; BBC</span>
+    <span>50 STORIES, ONE DAY</span>
+  </footer>
+
+</body>
+</html>
